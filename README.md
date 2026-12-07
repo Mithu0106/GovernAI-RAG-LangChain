@@ -47,7 +47,12 @@ Clause-Cited Risk Report ◀── Grounded Synthesis ◀── Context Compress
 
 ## Knowledge Base & Stack
 
-* **Frameworks Covered:** India DPDP Act & Rules, CERT-In Directions, EU AI Act, NIST AI RMF, ISO/IEC 27001 & 42001.
+* **Frameworks Covered:**
+EU Artificial Intelligence Act (Regulation (EU) 2024/1689)
+
+NIST AI Risk Management Framework (AI RMF 1.0)
+
+India Digital Personal Data Protection (DPDP) Act, 2023
 * **Tech Stack:** Python · LangChain · Hybrid Search (Dense + BM25) · Cross-Encoder Reranking · LangSmith · FastAPI · Streamlit
 
 ---
